@@ -1,2 +1,24 @@
+# robots.txt for https://melonbark.com
+# All crawlers may crawl the whole site. No page or asset is blocked.
+
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://melonbark.com/sitemap.xml
+
+# ------------------------------------------------------------------
+# AI-crawler policy: STUB, waiting on Mark's decision. Do not merge a
+# decision here until Mark chooses.
+#
+# Right now no AI-specific rules are set, so AI crawlers fall under the
+# "User-agent: *" group above and are allowed like any other crawler.
+#
+# Options for Mark (pick one, then replace this stub):
+#   1. Allow all AI crawlers explicitly (keep the default above, or add
+#      named groups such as GPTBot, ClaudeBot, Google-Extended,
+#      PerplexityBot with "Allow: /").
+#   2. Allow search engines but disallow specific AI-training crawlers
+#      with named "User-agent: <bot>" / "Disallow: /" groups.
+#   3. Keep or drop the Cloudflare Content Signals comment block that
+#      Cloudflare currently serves for this domain.
+# ------------------------------------------------------------------
