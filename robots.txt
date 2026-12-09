@@ -4,21 +4,56 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://melonbark.com/sitemap.xml
+# Allow major search and AI crawlers to traverse the site.
+# AI crawlers are intentionally allowed the same access as search engines
+# (Mark's choice, December 9, 2026).
 
-# ------------------------------------------------------------------
-# AI-crawler policy: STUB, waiting on Mark's decision. Do not merge a
-# decision here until Mark chooses.
-#
-# Right now no AI-specific rules are set, so AI crawlers fall under the
-# "User-agent: *" group above and are allowed like any other crawler.
-#
-# Options for Mark (pick one, then replace this stub):
-#   1. Allow all AI crawlers explicitly (keep the default above, or add
-#      named groups such as GPTBot, ClaudeBot, Google-Extended,
-#      PerplexityBot with "Allow: /").
-#   2. Allow search engines but disallow specific AI-training crawlers
-#      with named "User-agent: <bot>" / "Disallow: /" groups.
-#   3. Keep or drop the Cloudflare Content Signals comment block that
-#      Cloudflare currently serves for this domain.
-# ------------------------------------------------------------------
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Grok
+Allow: /
+
+User-agent: GrokBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://melonbark.com/sitemap.xml
